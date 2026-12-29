@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660" fill="none" stroke="#6B5F50" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="mitad">
+      <!-- contorno: cabeza, oreja, mandíbula y cuello -->
+      <path d="M300 36 C196 36 138 112 138 218 C138 262 142 300 150 336 C158 388 186 436 224 470 C250 494 274 506 300 506"/>
+      <path d="M139 252 C120 240 108 256 112 286 C116 316 130 340 150 338"/>
+      <path d="M128 268 C122 282 128 304 140 316" stroke-width="1.5"/>
+      <path d="M212 460 C212 510 208 548 186 572 C156 594 112 602 74 622"/>
+      <path d="M262 508 C262 548 270 586 292 622" stroke-width="1.5" opacity=".6"/>
+      <!-- ceja y ojo -->
+      <path d="M176 218 C196 198 232 196 266 212 C236 208 204 210 176 218 Z" fill="#6B5F50" stroke-width="1.6"/>
+      <path d="M182 256 C200 236 238 236 258 262 C236 274 204 274 182 256 Z"/>
+      <circle cx="221" cy="255" r="12"/><circle cx="221" cy="255" r="5" fill="#6B5F50"/>
+      <path d="M186 244 C204 226 238 228 260 250" stroke-width="1.5"/>
+      <!-- nariz y boca -->
+      <path d="M280 240 C284 280 276 312 264 336 C256 352 268 364 282 360"/>
+      <path d="M282 360 C288 368 294 370 300 370"/>
+      <path d="M240 416 C264 402 284 396 300 404 M240 416 C262 420 282 420 300 420 M240 416 C260 442 280 450 300 450"/>
+      <!-- zonas de referencia -->
+      <g stroke="#B79C86" stroke-width="1.5" stroke-dasharray="5 6">
+        <path d="M172 128 C210 112 256 106 300 106 M164 152 C206 136 254 130 300 130 M160 176 C204 160 252 156 300 156"/>
+        <path d="M286 184 C282 200 282 212 286 226"/>
+        <path d="M172 244 L152 232 M170 256 L148 256 M172 268 L152 280"/>
+        <path d="M194 288 C212 300 240 300 262 288"/>
+        <path d="M254 350 C236 372 226 396 226 420"/>
+        <path d="M228 430 C222 446 222 460 228 472"/>
+        <path d="M160 310 C184 312 216 322 240 346 M168 372 C188 366 210 368 226 384"/>
+        <path d="M270 474 C280 464 290 462 300 462"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#mitad" href="#mitad"/>
+  <use xlink:href="#mitad" href="#mitad" transform="translate(600 0) scale(-1 1)"/>
+</svg>
